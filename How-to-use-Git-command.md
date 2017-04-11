@@ -24,5 +24,5 @@ $ git init
 もしくは
 
 ```
-$ git clone <クローンするURL>
+$ git clone <クローンするリモートリポジトリのURL>
 ```
